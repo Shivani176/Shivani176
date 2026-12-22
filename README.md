@@ -46,7 +46,7 @@ Agentic AI • LangGraph • Multi-Agent Workflows • Advanced RAG • System D
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/shivani-rk/) • [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/) • [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME) • [Email](mailto:shivani.rk06@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shivani-rk/) • [Email](mailto:shivani.rk06@gmail.com)
 
 ## Featured Projects
 
