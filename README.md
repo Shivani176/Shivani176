@@ -1,37 +1,46 @@
 <div align="center">
 
-# Hi, I'm Shivani Kalal 👋
+<img alt="Hello, I'm Shivani Kalal 👋" src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=1&pause=1000&color=FF69B4&center=true&vCenter=true&repeat=false&width=500&height=45&lines=Hello%2C+I%27m+Shivani+Kalal+%F0%9F%91%8B">
 
-### Software Engineer building production LLM systems, agentic RAG pipelines, and data platforms
+🌱 Building backend systems and AI agents that hold up in production.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivani-rk)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:shivani.rk06@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=Shivani176&label=Views&color=ff69b4&style=flat)
 
 </div>
 
----
+## 👩‍💻 About Me
 
-## About
+Software Engineer with 2+ years of experience building backend services, data pipelines, and AI systems in Java and Python, from first design through on-call support.
 
-Software Engineer with 2+ years of experience building scalable backend services, LLM applications, and data pipelines. I hold an MS in Computer Science from the University of Mississippi (2026). I'm currently an Applied AI Engineer working on LLM security evaluation, agentic RAG workflows, and prompt-injection defenses.
+I currently ship model-scoring services at Dell Technologies. Before that, I took a multi-agent AI platform from prototype to 500+ users and built insurance microservices serving 1M users. I hold an MS in Computer Science from the University of Mississippi.
 
-## Experience Highlights
+**Specialties:** Backend Engineering • Distributed Systems • Data Pipelines • AI Agents • RAG • LLM Evaluation & Security
 
-- **Applied AI Engineer, University of Mississippi (Jul 2026 – Present):** Built an automated evaluation harness with 150+ test cases across eight agent and RAG workflows, raising regression pass rate from 88% to 97%. Reduced prompt-injection attack success from 100% to 0% with zero utility loss across 360 controlled trials.
-- **Software Engineer, Graduate Research, University of Mississippi (Aug 2024 – May 2026):** Built a full-stack research repository serving 500+ researchers, cutting query latency from 400ms to 250ms with PostgreSQL indexing and Redis caching.
-- **Software Engineer, Previous Role (Jun 2022 – Jul 2024):** Built and owned an LLM application that generated 4,000+ test cases adopted by 10+ engineers. Designed PySpark ETL pipelines processing 2M+ records daily and Kafka microservices for asynchronous job processing.
+## 💼 Experience Highlights
 
-## Tech Stack
+- **Software Engineer (Contract), Dell Technologies (May 2026 – Present):** Serve 2,000+ model predictions a day through Spring Boot and FastAPI services. Cut p95 API latency by 25% with Kafka and deployment time from 40 to 25 minutes.
+- **Software Engineer, Applied AI, University of Mississippi (Aug 2024 – May 2026):** Shipped a LangGraph multi-agent platform to 500+ users. Raised workflow pass rates from 88% to 97% and reduced prompt-injection success from 100% to 0% in testing.
+- **Software Engineer, Insurance Platforms (Jun 2022 – Jul 2024):** Built Java microservices supporting 1M users at peaks of 2K requests per second, and PySpark pipelines processing 2M+ records a day.
 
-**Languages:** Python, Java, TypeScript, JavaScript
+## 🛠️ Tech Stack
 
-**LLMs & Agentic AI:** OpenAI, Anthropic Claude, LangChain, LangGraph, RAG, Agentic Workflows, Multi-Agent Orchestration, LLM Evaluation, AI Safety
+<div align="center">
 
-**AI / ML:** PyTorch, TensorFlow, scikit-learn, Transformers, NLP, MLflow
+<img alt="Java, Python, TypeScript, C++, Spring Boot, FastAPI, Django, React, Node.js, Kafka, PostgreSQL, MongoDB, Cassandra, AWS, Azure, GCP, Docker, Kubernetes, Terraform, Jenkins, Prometheus, Grafana, PyTorch, scikit-learn" src="https://skillicons.dev/icons?i=java,py,ts,cpp,spring,fastapi,django,react,nodejs,kafka,postgres,mongodb,cassandra,aws,azure,gcp,docker,kubernetes,terraform,jenkins,prometheus,grafana,pytorch,sklearn&perline=12">
 
-**Backend & Data:** Django, FastAPI, Flask, Spring Boot, Node.js, React, Kafka, PySpark, PostgreSQL, Redis, ChromaDB
+</div>
 
-**Cloud & DevOps:** Microsoft Azure, AWS, Docker, Azure DevOps, CI/CD, Azure Monitor, Application Insights, Git
+**AI:** LangGraph • LangChain • MCP • RAG • Amazon Bedrock AgentCore • Azure OpenAI • Claude Code
+
+**Data & Observability:** PySpark • Airflow • Databricks • BigQuery • Datadog • Splunk
+
+## 🚀 Focus Areas
+
+Backend APIs & Microservices • Event-Driven Systems • Data Pipelines • ML Model Serving • AI Agents & RAG • LLM Evaluation & Guardrails
+
+## 🌱 Currently Exploring
+
+Agentic AI • LangGraph • Multi-Agent Workflows • Advanced RAG • System Design
 
 ## Featured Projects
 
@@ -61,8 +70,10 @@ Transformer-based NMT model built from scratch, achieving a **22% BLEU improveme
 
 ---
 
+## 📫 Connect
+
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shivani-rk)
+[LinkedIn](https://www.linkedin.com/in/shivani-rk/) • [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/) • [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME) • [Email](mailto:shivani.rk06@gmail.com)
 
 </div>
