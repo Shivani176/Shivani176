@@ -42,6 +42,12 @@ Backend APIs & Microservices • Event-Driven Systems • Data Pipelines • ML 
 
 Agentic AI • LangGraph • Multi-Agent Workflows • Advanced RAG • System Design
 
+## 📫 Connect
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/shivani-rk/) • [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/) • [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME) • [Email](mailto:shivani.rk06@gmail.com)
+
 ## Featured Projects
 
 ### 🔬 [MARS – Memory-Augmented Research System](https://github.com/Shivani176/MARS)
@@ -70,10 +76,6 @@ Transformer-based NMT model built from scratch, achieving a **22% BLEU improveme
 
 ---
 
-## 📫 Connect
 
-<div align="center">
-
-[LinkedIn](https://www.linkedin.com/in/shivani-rk/) • [LeetCode](https://leetcode.com/u/YOUR_LEETCODE_USERNAME/) • [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME) • [Email](mailto:shivani.rk06@gmail.com)
 
 </div>
